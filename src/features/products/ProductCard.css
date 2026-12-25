@@ -1,0 +1,45 @@
+.card {
+  position: relative;
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.card-coeur {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: none;
+  border: none;
+  color: #b84a0e;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.card-image {
+  height: 120px;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-lien { text-decoration: none; color: black; }
+.card-note { color: #b84a0e; }
+.card-note span { color: gray; }
+
+.card-bas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-bas strong { color: #0e7c9e; }
+
+.card-bas .btn {
+  width: auto;
+  margin: 0;
+  padding: 8px 12px;
+  background-color: #0e7c9e;
+}

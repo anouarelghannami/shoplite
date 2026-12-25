@@ -1,0 +1,62 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #e6f2f7;
+  border-bottom: 1px solid gray;
+}
+
+.header a {
+  text-decoration: none;
+  color: black;
+}
+
+.header .header-logo {
+  color: #0e7c9e;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.header-recherche {
+  width: 40%;
+  padding: 8px;
+  border: 1px solid gray;
+  border-radius: 8px;
+}
+
+.header-liens {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-panier {
+  position: relative;
+  font-size: 22px;
+}
+
+.header-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #b84a0e;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* tilifon */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .header-recherche {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

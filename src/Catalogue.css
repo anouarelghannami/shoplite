@@ -1,0 +1,22 @@
+.catalogue {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 16px;
+}
+
+.catalogue .filters {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.contenu {
+  flex: 1;
+}
+
+.barre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
